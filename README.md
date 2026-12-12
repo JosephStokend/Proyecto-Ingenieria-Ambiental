@@ -22,7 +22,7 @@ Cada archivo CSV se analiza por separado y los resultados se muestran en una tab
 
 ### Opción 1: ejecutable (sin instalar Python)
 
-1. Descarga el archivo `.zip` desde la sección **Releases** de este repositorio.
+1. Descomprima el archivo `.zip` que le compartiremos mediante un enlace o carpeta comparitda.
 2. Extrae la carpeta completa y abre `AnalisisRuido.exe`.
 
 > Solo funciona en Windows. Si aparece el aviso "Windows protegió su PC", elige **Más información** y luego **Ejecutar de todos modos**.
